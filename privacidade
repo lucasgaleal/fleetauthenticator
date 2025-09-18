@@ -1,0 +1,8 @@
+Política de Privacidade — FleetAuthenticator
+O FleetAuthenticator não coleta, compartilha ou vende informações pessoais.
+
+Todas as chaves de autenticação adicionadas são vinculadas exclusivamente à conta Google do usuário e armazenadas de forma segura no Supabase.
+
+Não utilizamos cookies de rastreamento, não compartilhamos informações com terceiros e não acessamos dados fora do necessário para fornecer a autenticação em dois fatores.
+
+O único propósito desta extensão é oferecer uma forma simples e segura de autenticação 2FA diretamente no navegador.
